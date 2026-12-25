@@ -1,11 +1,12 @@
 name: 트렌드 데이터 자동 업데이트
 
 on:
-  schedule:
-    # 매주 월요일 00:00 UTC = 09:00 KST
-    - cron: '0 0 * * 1'
-    # 매주 목요일 00:00 UTC = 09:00 KST
-    - cron: '0 0 * * 4'
+  # schedule:
+  #   # 매주 월요일 00:00 UTC = 09:00 KST
+  #   - cron: '0 0 * * 1'
+  #   # 매주 목요일 00:00 UTC = 09:00 KST
+  #   - cron: '0 0 * * 4'
+  # 업데이트 중단으로 자동 실행 끔 (2026-12-26). 재개하려면 위 주석 해제.
   workflow_dispatch:  # 수동 실행 버튼 (테스트용)
 
 concurrency:
